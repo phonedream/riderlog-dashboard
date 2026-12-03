@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "refreshHours": 3,
+  "stop": { "minutes": 3, "speedKmh": 3 },
+  "acceptance": {
+    "threshold": 80,
+    "window": 30,
+    "rateRegex": "^수락률\\s*(\\d{1,3})\\s*%$"
+  },
+  "accept": {
+    "exact": ["배차수락", "수락", "배달 수락", "수락하기", "모두 수락", "배달시작", "배달 시작"],
+    "counted": "^(\\d+)\\s*건\\s*모두\\s*수락$"
+  },
+  "capture": {
+    "rejectKeywords": ["거절"],
+    "cancelKeywords": ["취소"],
+    "maxLen": 40
+  },
+  "mission": {
+    "cardHead": "^(\\d+), /(\\d+)(?:,|$)",
+    "title": "배달미션",
+    "section": "진행 배달미션",
+    "tabs": ["예정", "진행", "보상", "종료"]
+  },
+  "dispatch": {
+    "martKeywords": ["B마트", "비마트", "스토어"],
+    "homeGu": ["동래구", "연제구"],
+    "homeDong": ["수안동", "낙민동", "칠산동", "복천동", "명륜동", "온천동", "사직동", "안락동", "명장동", "거제동", "연산동"],
+    "otherGu": ["금정구", "부산진구", "해운대구", "수영구", "남구", "북구", "사상구", "사하구", "서구", "중구", "동구", "영도구", "강서구", "기장군"]
+  }
+}
