@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": 1,
+  "configVersion": 2,
   "refreshHours": 3,
   "stop": { "minutes": 3, "speedKmh": 3 },
   "acceptance": {
@@ -15,6 +15,9 @@
   "capture": {
     "rejectKeywords": ["거절"],
     "cancelKeywords": ["취소"],
+    "cancelConfirm": ["배차가 취소되었습니다."],
+    "ignore": ["모두 거절", "신규배차_모두거절버튼", "배차취소", "취소"],
+    "rejectClick": ["모두 거절", "거절", "배차 거절"],
     "maxLen": 40
   },
   "mission": {
@@ -28,5 +31,9 @@
     "homeGu": ["동래구", "연제구"],
     "homeDong": ["수안동", "낙민동", "칠산동", "복천동", "명륜동", "온천동", "사직동", "안락동", "명장동", "거제동", "연산동"],
     "otherGu": ["금정구", "부산진구", "해운대구", "수영구", "남구", "북구", "사상구", "사하구", "서구", "중구", "동구", "영도구", "강서구", "기장군"]
-  }
+  },
+  "goal": { "weekly": 250 },
+  "promo": { "tiers": [{ "from": 51, "bonus": 200 }, { "from": 151, "bonus": 1300 }] },
+  "rally": { "kind": "랠리", "target": 112, "end": "2026-12-08", "windowStart": "16:00", "windowEnd": "20:59" },
+  "wait": { "minSamples": 3 }
 }
